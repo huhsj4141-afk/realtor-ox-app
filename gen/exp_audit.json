@@ -1535,7 +1535,7 @@
 "35-22-14":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"fdc2b8ced3","hits":0},
 "35-22-15":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"2801bb83f0","hits":0},
 "35-22-16":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"ef42a558fc","hits":0},
-"35-22-17":{"ok":false,"sev":"high","issues":["보기 ③: 정답 지문인 ㄷ(이전등기 판결을 원인으로 말소등기를 신청할 수는 없음)이 옳은 지문이고 ㄴ(진정명의회복은 계약이 아니므로 토지거래계약허가증 불요)이 틀린 지문인데, 해설은 ㄱ과 ㄴ이 옳고 ㄷ이 틀렸다고 정반대로 설명함"],"m":"gemini-3.8-flash","d":"2026-12-06","h":"788fa08276","hits":2},
+"35-22-17":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.8-flash","d":"2026-12-07","h":"87e3af6558","hits":0},
 "35-22-18":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"d092141080","hits":0},
 "35-22-19":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"c7cc22812c","hits":0},
 "35-22-2":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"9443e9c7e7","hits":0},
