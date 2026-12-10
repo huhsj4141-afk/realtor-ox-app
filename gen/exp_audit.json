@@ -1160,7 +1160,7 @@
 "33-22-27":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.5-flash-lite","d":"2026-11-25","h":"c14802f6bd","hits":0},
 "33-22-28":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.5-flash-lite","d":"2026-11-25","h":"f3477c4a9a","hits":0},
 "33-22-29":{"ok":true,"sev":"","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"b5e0da5464","hits":0},
-"33-22-3":{"ok":false,"sev":"high","issues":["해설 전체: 공간정보관리법 시행령 제56조 제2항에 따르면 토지이동현황 조사계획은 원칙적으로 '시·군·구'별로 수립하되, 부득이한 사유가 있는 때에는 '읍·면·동'별로 수립할 수 있음. 해설은 원칙과 예외를 정반대(원칙 읍·면·동, 예외 시·군·구)로 잘못 설명하고 있음"],"m":"gemini-3.8-flash","d":"2026-12-09","h":"fb41035e18","hits":2},
+"33-22-3":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.8-flash","d":"2026-12-10","h":"d4fc6631a3","hits":0},
 "33-22-30":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.5-flash-lite","d":"2026-11-25","h":"87cf3979a7","hits":0},
 "33-22-31":{"ok":true,"sev":"","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"6a8ced94a5","hits":0},
 "33-22-32":{"ok":true,"sev":"","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"2aedf91b03","hits":0},
