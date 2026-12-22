@@ -875,7 +875,7 @@
 "32-21-19":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"2bddf94476","hits":0},
 "32-21-2":{"ok":true,"sev":"","issues":[],"m":"gemini-3.8-flash","d":"2026-12-06","h":"c9c065ebb5","hits":0},
 "32-21-20":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.5-flash-lite","d":"2026-11-25","h":"ecec78a27d","hits":0},
-"32-21-21":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.5-flash-lite","d":"2026-11-25","h":"82c9eb9577","hits":0},
+"32-21-21":{"ok":true,"sev":"","issues":[],"m":"gemini-3.8-flash","d":"2026-12-22","h":"a40502b24b","hits":0},
 "32-21-22":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"f48e77470c","hits":0},
 "32-21-23":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.1-flash-lite","d":"2026-11-24","h":"8987e10244","hits":0},
 "32-21-24":{"ok":true,"sev":"low","issues":[],"m":"gemini-3.5-flash-lite","d":"2026-12-05","h":"698afea76b","hits":0},
